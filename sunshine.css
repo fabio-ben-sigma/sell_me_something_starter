@@ -1,0 +1,23 @@
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: #bdd5f6; /* */
+  --onprimary: #000000; /* */
+  --secondary: #3f5d99; /* */
+  --onsecondary: #000000; /* */
+  --tertiary: #f7e363; /* */
+  --ontertiary: #000000; /* */
+  --page: #ffffff; /* */
+  --onpage: #000000; /* */
+  --detail: #ffd630; /* */
+  --detail2: #ffd630; /* */
+  --gradient-start1: #76afff; /* */
+  --gradient-end1: #4a32ff; /* */
+  --gradient-start2: #ff7676; /* */
+  --gradient-end2: #ffb032; /* */
+  
+  --body-font: 1rem Verdana, sans-serif;
+  --header-font: lighter 3rem "Gorditas", cursive;
+  --title-font: lighter 2rem "Gorditas", cursive;
+  --quote-font: lighter 1.5rem "Gorditas", cursive;
+}
